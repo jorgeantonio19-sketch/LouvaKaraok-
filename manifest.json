@@ -1,0 +1,21 @@
+{
+  "name": "Louva Karaokê",
+  "short_name": "Louva Karaokê",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#060d2e",
+  "theme_color": "#060d2e",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "louva-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
